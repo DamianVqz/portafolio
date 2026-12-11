@@ -5,63 +5,200 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Damian Vazquez Pino | Desarrollador de Software</title>
     <meta name="description" content="Portafolio de Damian Vazquez Pino: perfil, proyectos y experiencia en desarrollo de software.">
+    <link rel="stylesheet" href="/tailwind.css">
     <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-    <nav aria-label="Navegación principal">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
+<body class="bg-slate-50 text-slate-900 antialiased">
+    <nav id="inicio" aria-label="Navegación principal" class="mx-auto flex max-w-6xl flex-wrap items-center justify-end gap-6 px-6 py-5">
+        <a href="#sobre-mi" class="text-sm font-medium text-slate-600 no-underline transition hover:text-blue-700">Sobre mí</a>
+        <a href="#proyectos" class="text-sm font-medium text-slate-600 no-underline transition hover:text-blue-700">Proyectos</a>
+        <a href="#contacto" class="text-sm font-medium text-slate-600 no-underline transition hover:text-blue-700">Contacto</a>
     </nav>
 
-    <h1>Mi portafolio</h1>
-    <p>Hola, soy Damian Vasquez Pino. Bienvenido a mi portafolio.</p>
-
-    <section id="sobre-mi">
-        <h2>Sobre mí</h2>
-        <p>
-            Recién graduado en Desarrollo de Software por la Universidad Tecnológica de Panamá, con base sólida en programación y 
-            bases de datos y práctica en desarrollo de aplicaciones web a través de proyectos académicos (HTML, CSS, JavaScript, PHP y SQL). 
-            Busco incorporarme como Programador Junior a un equipo de desarrollo donde pueda aportar, aprender nuevas tecnologías y crecer 
-            profesionalmente. Me caracterizan el aprendizaje rápido, la proactividad, la organización y el compromiso. Tengo además interés en 
-            la automatización con Python.
+    <header class="mx-auto max-w-6xl px-6 py-16 sm:py-24">
+        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-blue-700">
+            Desarrollador de software junior
         </p>
 
-        <h3>Tecnologías</h3>
-        <ul>
-            <li>HTML y CSS</li>
-            <li>JavaScript</li>
-            <li>PHP y SQL</li>
-        </ul>
-        <p>Explorando Python para automatización.</p>
-    </section>
+        <h1 class="max-w-4xl text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
+            Damian Vasquez Pino
+        </h1>
 
-    <section id="proyectos">
-        <h2>Proyectos</h2>
-        <div class="project-grid">
-            <article class="project-card">
-                <h3>Spoiler World</h3>
-                <p>Sitio web para consultar reseñas y spoilers de películas.</p>
-                <p><strong>Tecnologías:</strong> Java, JSP y MariaDB, configurada para Tomcat.</p>
-                <p><strong>Mi aporte:</strong> Como parte de un equipo, colaboré en las páginas de descripción y ratings, en algunas consultas a la base de datos y en la documentación.</p>
-                <p><strong>Estado:</strong> En progreso.</p>
-                <!-- <a href="https://github.com/tu-usuario/tu-proyecto">Ver código</a> -->
-            </article>
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+            Recién graduado en Desarrollo de Software por la Universidad Tecnológica de Panamá.
+            Me interesa crear aplicaciones web y seguir creciendo como desarrollador.
+        </p>
 
-            <article class="project-card">
-                <h3>Buscador del clima por ciudad</h3>
-                <p>Aplicación web para consultar el clima de una ciudad usando una API.</p>
-                <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript y API REST.</p>
-                <p><strong>Estado:</strong> Idea futura.</p>
-            </article>
+        <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#proyectos"
+            class="rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white no-underline transition hover:bg-blue-800">
+                Ver proyectos
+            </a>
+
+            <a href="#contacto"
+            class="rounded-lg border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 no-underline transition hover:border-blue-700 hover:text-blue-700">
+                Contactarme
+            </a>
+        </div>
+    </header>
+
+    <section id="sobre-mi" class="scroll-mt-8 border-t border-slate-200 bg-white px-6 py-16 sm:py-20">
+        <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-5 md:gap-12">
+            <div class="md:col-span-3">
+                <p class="text-sm font-semibold uppercase tracking-[0.18em] text-blue-700">
+                    Perfil
+                </p>
+
+                <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
+                    Sobre mí
+                </h2>
+
+                <p class="mt-6 text-base leading-8 text-slate-600">
+                    Recién graduado en Desarrollo de Software por la Universidad Tecnológica de Panamá,
+                    con base sólida en programación y bases de datos y práctica en desarrollo de
+                    aplicaciones web a través de proyectos académicos (HTML, CSS, JavaScript, PHP y SQL).
+                    Busco incorporarme como Programador Junior a un equipo de desarrollo donde pueda
+                    aportar, aprender nuevas tecnologías y crecer profesionalmente. Me caracterizan el
+                    aprendizaje rápido, la proactividad, la organización y el compromiso. Tengo además
+                    interés en la automatización con Python.
+                </p>
+            </div>
+
+            <aside class="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 md:col-span-2">
+                <h3 class="text-lg font-semibold text-slate-950">
+                    Tecnologías
+                </h3>
+
+                <ul class="mt-5 flex list-none flex-wrap gap-3 p-0">
+                    <li class="rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700">HTML y CSS</li>
+                    <li class="rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700">JavaScript</li>
+                    <li class="rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700">PHP y SQL</li>
+                </ul>
+
+                <div class="mt-6 border-t border-slate-200 pt-5">
+                    <p class="text-sm font-medium text-slate-500">Explorando</p>
+                    <p class="mt-2 text-sm font-semibold text-slate-700">Python para automatización</p>
+                </div>
+            </aside>
         </div>
     </section>
 
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Puedes escribirme a:
-            <a href="mailto:damian.vasquez.ap@gmail.com">damian.vasquez.ap@gmail.com</a>
-        </p>
+    <section id="proyectos" class="scroll-mt-8 bg-slate-50 px-6 py-16 sm:py-20">
+        <div class="mx-auto max-w-6xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.18em] text-blue-700">
+                Experiencia académica
+            </p>
+
+            <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
+                Proyectos
+            </h2>
+
+            <div class="mt-10 grid gap-6 md:grid-cols-2">
+                <article class="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md sm:p-8">
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">
+                                Proyecto académico · Trabajo en equipo
+                            </p>
+                            <h3 class="mt-3 text-xl font-bold text-slate-950">
+                                Spoiler World
+                            </h3>
+                        </div>
+
+                        <span class="shrink-0 rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800 ring-1 ring-amber-200">
+                            En progreso
+                        </span>
+                    </div>
+
+                    <p class="mt-5 leading-7 text-slate-600">
+                        Sitio web para consultar reseñas y spoilers de películas.
+                    </p>
+
+                    <div class="mt-6">
+                        <h4 class="text-sm font-semibold text-slate-900">Mi aporte</h4>
+                        <p class="mt-2 leading-7 text-slate-600">
+                            Colaboré en las páginas de descripción y ratings, en algunas consultas
+                            a la base de datos y en la documentación.
+                        </p>
+                    </div>
+
+                    <div class="mt-auto pt-6">
+                        <p class="text-sm font-semibold text-slate-900">Tecnologías</p>
+                        <ul class="mt-3 flex list-none flex-wrap gap-2 p-0">
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Java</li>
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">JSP</li>
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">MariaDB</li>
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">Tomcat</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md sm:p-8">
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">
+                                Proyecto personal · Idea futura
+                            </p>
+                            <h3 class="mt-3 text-xl font-bold text-slate-950">
+                                Buscador del clima por ciudad
+                            </h3>
+                        </div>
+
+                        <span class="shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 ring-1 ring-slate-200">
+                            Idea futura
+                        </span>
+                    </div>
+
+                    <p class="mt-5 leading-7 text-slate-600">
+                        Aplicación web para consultar el clima de una ciudad usando una API.
+                    </p>
+
+                    <div class="mt-auto pt-6">
+                        <p class="text-sm font-semibold text-slate-900">Tecnologías previstas</p>
+                        <ul class="mt-3 flex list-none flex-wrap gap-2 p-0">
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">HTML</li>
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">CSS</li>
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">JavaScript</li>
+                            <li class="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">API REST</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
     </section>
+
+    <section id="contacto" class="scroll-mt-8 border-t border-slate-200 bg-white px-6 py-16 sm:py-20">
+        <div class="mx-auto max-w-6xl">
+            <div class="max-w-3xl rounded-3xl bg-blue-700 px-6 py-10 shadow-sm sm:px-10 sm:py-12">
+                <p class="text-sm font-semibold uppercase tracking-[0.18em] text-blue-100">
+                    Hablemos
+                </p>
+
+                <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                    Contacto
+                </h2>
+
+                <p class="mt-4 max-w-xl leading-7 text-blue-100">
+                    Estoy abierto a conversar sobre oportunidades de trabajo junior,
+                    colaboración y desarrollo web.
+                </p>
+
+                <a href="mailto:damian.vasquez.ap@gmail.com"
+                class="mt-7 inline-flex rounded-lg bg-white px-5 py-3 text-sm font-semibold text-blue-800 no-underline transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                    Escríbeme por correo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-200 bg-slate-50 px-6 py-6">
+        <div class="mx-auto flex max-w-6xl flex-col gap-3 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+            <p>Portafolio de Damian Vasquez Pino</p>
+            <a href="#inicio"
+            class="font-medium text-blue-700 no-underline transition hover:text-blue-900">
+                Volver al inicio ↑
+            </a>
+        </div>
+    </footer>
 </body>
 </html>
